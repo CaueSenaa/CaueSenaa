@@ -41,7 +41,7 @@ Meu foco é **desenvolvimento front-end**, e venho construindo uma base prática
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="48" width="48" alt="CSS3" title="CSS3" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="48" width="48" alt="JavaScript" title="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="48" width="48" alt="React" title="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-plain.svg" height="48" width="48" alt="Vite" title="Vite" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="48" width="48" alt="Vite" title="Vite" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="48" width="48" alt="Java" title="Java" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" height="48" width="48" alt="Spring Boot" title="Spring Boot" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" width="48" alt="Python" title="Python" />
@@ -51,8 +51,8 @@ Meu foco é **desenvolvimento front-end**, e venho construindo uma base prática
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" />
     <img src="https://cdn.simpleicons.org/github/black" height="48" width="48" alt="GitHub" title="GitHub" />
   </picture>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-plain.svg" height="48" width="48" alt="VS Code" title="VS Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-plain.svg" height="48" width="48" alt="Netlify" title="Netlify" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="48" width="48" alt="VS Code" title="VS Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" height="48" width="48" alt="Netlify" title="Netlify" />
 </div>
 
 ---
@@ -65,7 +65,7 @@ Landing page para divulgação dos serviços de manicure da Esther Lins, com age
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="32" width="32" alt="React" title="React" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="32" width="32" alt="JavaScript" title="JavaScript" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="32" width="32" alt="CSS3" title="CSS3" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-plain.svg" height="32" width="32" alt="Netlify" title="Netlify" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" height="32" width="32" alt="Netlify" title="Netlify" />
 
 🔗 [Ver site no ar](https://sthe-nails.netlify.app)
 
@@ -73,7 +73,7 @@ Landing page para divulgação dos serviços de manicure da Esther Lins, com age
 Tela de login responsiva com tema claro e escuro, desenvolvida em React + Vite.
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="32" width="32" alt="React" title="React" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-plain.svg" height="32" width="32" alt="Vite" title="Vite" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" height="32" width="32" alt="Vite" title="Vite" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="32" width="32" alt="JavaScript" title="JavaScript" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="32" width="32" alt="CSS3" title="CSS3" />
 
