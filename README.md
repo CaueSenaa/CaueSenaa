@@ -11,6 +11,12 @@
 
 ![Buscando estágio em desenvolvimento](https://img.shields.io/badge/Buscando_est%C3%A1gio-Desenvolvimento-2ea44f?style=for-the-badge)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CaueSenaa/CaueSenaa/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CaueSenaa/CaueSenaa/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man comendo o gráfico de contribuições de Cauê Sena" src="https://raw.githubusercontent.com/CaueSenaa/CaueSenaa/output/pacman-contribution-graph.svg" />
+</picture>
+
 </div>
 
 ---
@@ -102,20 +108,6 @@ Sistema de gerenciamento de uma loja de jogos digitais, desenvolvido com Java e 
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=CaueSenaa&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de Cauê Sena" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaueSenaa&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas por Cauê Sena" />
-
-</div>
-
----
-
-## 👻 Pac-Man comendo minhas contribuições
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CaueSenaa/CaueSenaa/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CaueSenaa/CaueSenaa/output/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man comendo o gráfico de contribuições de Cauê Sena" src="https://raw.githubusercontent.com/CaueSenaa/CaueSenaa/output/pacman-contribution-graph.svg" />
-</picture>
 
 </div>
 
